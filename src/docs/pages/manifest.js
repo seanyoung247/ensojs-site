@@ -43,6 +43,12 @@ export const pages = [
                 loader: () => import('./components/overview.enso'),
             },
             {
+                id: "components-inline",
+                title: "Inline",
+                link: "components-inline",
+                loader: () => import('./components/inline.enso'),
+            },
+            {
                 id: "components-creation",
                 title: "Creation",
                 link: "components-creation",
