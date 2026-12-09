@@ -224,7 +224,7 @@ export default Enso.component('components-inline-page', {
                             }
                         });
                     </script>
-                    <style src="../styles/reset.css"></style>
+                    <style src="./reset.css"></style>
                     <style>
                         :host{
                             display: flex;
